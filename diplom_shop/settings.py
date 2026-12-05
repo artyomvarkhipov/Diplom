@@ -130,3 +130,6 @@ REST_FRAMEWORK = {
         'rest_framework.authentication.TokenAuthentication',
     ],
 }
+
+DEFAULT_FROM_EMAIL = 'noreply@diplom-shop.ru'
+

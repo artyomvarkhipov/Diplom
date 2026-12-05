@@ -1,13 +1,18 @@
 from django.urls import path
 from backend.views import (
-    RegisterAccount, LoginAccount, CategoryView, ShopView,
-    ProductInfoView, BasketView, PartnerUpdate, ContactView, OrderView
+    RegisterAccount, ConfirmAccount, AccountDetails, LoginAccount,
+    CategoryView, ShopView, ProductInfoView, BasketView,
+    PartnerUpdate, PartnerState, PartnerOrders, ContactView, OrderView
 )
 
 app_name = 'backend'
 urlpatterns = [
     path('partner/update', PartnerUpdate.as_view(), name='partner-update'),
+    path('partner/state', PartnerState.as_view(), name='partner-state'),
+    path('partner/orders', PartnerOrders.as_view(), name='partner-orders'),
     path('user/register', RegisterAccount.as_view(), name='user-register'),
+    path('user/register/confirm', ConfirmAccount.as_view(), name='user-register-confirm'),
+    path('user/details', AccountDetails.as_view(), name='user-details'),
     path('user/login', LoginAccount.as_view(), name='user-login'),
     path('user/contact', ContactView.as_view(), name='user-contact'),
     path('categories', CategoryView.as_view(), name='categories'),
