@@ -1,3 +1,5 @@
+# Этап 4 и Этап 5. Представления (API views) для регистрации, входа, каталога, корзины и заказов
+
 from json import loads as load_json
 
 from django.contrib.auth import authenticate

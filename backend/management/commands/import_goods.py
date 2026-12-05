@@ -1,3 +1,5 @@
+# Этап 3. Реализация импорта товаров и характеристик из YAML-файла в базу данных
+
 import yaml
 from django.core.management.base import BaseCommand
 from backend.models import Shop, Category, Product, ProductInfo, Parameter, ProductParameter

@@ -1,3 +1,5 @@
+# Этап 4. Сериализаторы для преобразования моделей в JSON и проверки входных данных
+
 from rest_framework import serializers
 from backend.models import User, Category, Shop, ProductInfo, Product, ProductParameter, OrderItem, Order, Contact
 

@@ -1,3 +1,5 @@
+# Этап 2. Создание моделей базы данных для магазина, товаров, заказов и пользователей
+
 from django.contrib.auth.base_user import BaseUserManager
 from django.contrib.auth.models import AbstractUser
 from django.contrib.auth.validators import UnicodeUsernameValidator

@@ -1,3 +1,5 @@
+# Этап 1. Базовая настройка проекта Django, подключение приложений, почты и базы данных
+
 """
 Django settings for diplom_shop project.
 

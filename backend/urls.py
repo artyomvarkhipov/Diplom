@@ -1,3 +1,5 @@
+# Этап 4 и Этап 5. Маршруты API приложения backend
+
 from django.urls import path
 from backend.views import (
     RegisterAccount, ConfirmAccount, AccountDetails, LoginAccount,
